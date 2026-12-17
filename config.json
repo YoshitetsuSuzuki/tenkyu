@@ -1,0 +1,10 @@
+{
+  "ads_enabled": false,
+  "rewarded_enabled": false,
+  "iap_enabled": false,
+  "minimum_interval_between_ads": 60,
+  "levelplay": {
+    "ios": { "appKey": "", "rewarded": "" },
+    "android": { "appKey": "", "rewarded": "" }
+  }
+}
